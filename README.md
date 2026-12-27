@@ -1,2 +1,2 @@
-# Menaltekeli.githup.io
+# menaltekeli.githup.io
 Menaltekeli Homepage.
